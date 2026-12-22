@@ -1,4 +1,3 @@
-
 /* Hero - Section */
 
 .hero-section {
@@ -82,16 +81,16 @@
 }
 
 .layer-3 {
-  background-image: url("../assets/img/yellow-curtain-3.svg");
-  background-size: 100% 100%;
-  background-position: center;
+    background-image: url("../assets/img/yellow-curtain-3.svg");
+    background-size: 100% 100%;
+    background-position: center;
 
-  z-index: 3;
-  opacity: 0;
+    z-index: 3;
+    opacity: 0;
 
-  animation:
-    curtainshow 0.9s ease-in-out 3.1s forwards,
-    curtaintoleft 2.3s ease-out 2.2s forwards;
+    animation:
+        curtainshow 0.9s ease-in-out 3.1s forwards,
+        curtaintoleft 2.3s ease-out 2.2s forwards;
 }
 
 .hero-text {
@@ -138,7 +137,8 @@
     height: 180px;
 
     opacity: 0;
-    z-index: 6;;
+    z-index: 6;
+    ;
 
     animation: sealinfly 1s ease-out 3.5s forwards;
 }
@@ -216,15 +216,15 @@
 }
 
 @keyframes sealinfly {
-  0% {
-    opacity: 0;
-    transform: translateY(100px) scale(0.3);
-  }
+    0% {
+        opacity: 0;
+        transform: translateY(100px) scale(0.3);
+    }
 
-  100% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
 }
 
 
@@ -239,34 +239,34 @@
 }
 
 @keyframes textshow {
-  0% {
-    opacity: 0;
-  }
+    0% {
+        opacity: 0;
+    }
 
-  100% {
-    opacity: 1;
-  }
+    100% {
+        opacity: 1;
+    }
 }
 
 @keyframes titlemovesfrombottom {
-  0% {
-    opacity: 0;
-    transform: translateY(40px);
-  }
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
 
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 
 @keyframes textmovesleft {
-  0% {
-    transform: translateX(0);
-  }
+    0% {
+        transform: translateX(0);
+    }
 
-  100% {
-    transform: translateX(-135%);
-  }
+    100% {
+        transform: translateX(-135%);
+    }
 }
