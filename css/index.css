@@ -84,7 +84,6 @@
     background-image: url("../assets/img/yellow-curtain-3.svg");
     background-size: 100% 100%;
     background-position: center;
-
     z-index: 3;
     opacity: 0;
 
@@ -94,8 +93,12 @@
 }
 
 .hero-text {
+    display: flex;
+    flex-direction: column;
     max-width: 345px;
+    max-height: 227px;
 
+    gap: 32px;
     opacity: 1;
 
     animation: textmovesleft 1.3s ease-out 2.2s forwards;
@@ -107,8 +110,8 @@
     font-size: 60px;
     font-weight: 700;
     color: var(--secondary-braun);
-
-    margin-bottom: 32px;
+    line-height: 120%;
+    /* margin-bottom: 32px; */
 
     opacity: 0;
 
@@ -138,7 +141,6 @@
 
     opacity: 0;
     z-index: 6;
-    ;
 
     animation: sealinfly 1s ease-out 3.5s forwards;
 }
@@ -158,6 +160,9 @@
 
 .seal-bg {
     z-index: 1;
+    box-shadow: -2px 4px 10.8px 0px rgba(0, 0, 0, 0.25);
+    border-radius: 50%;
+
 }
 
 .seal-flag {
