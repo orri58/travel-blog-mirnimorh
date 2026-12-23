@@ -9,6 +9,63 @@
     scroll-behavior: smooth;
 }
 
+h1 {
+    font-family: "Arima";
+    font-weight: 700;
+    font-size: 64px;
+    color: var(--primary-yellow);
+    line-height: 120%;
+    padding-bottom: 8px;
+}
+
+h2 {
+    font-family: "Palanquin";
+    font-size: 40px;
+    font-weight: 600;
+    color: var(--primary-green);
+    line-height: 120%;
+    padding-bottom: 8px;
+}
+
+h3 {
+    font-family: "Arima";
+    font-weight: 600;
+    line-height: 120%;
+    font-size: 32px;
+    color: var(--secondary-braun);
+}
+
+h4 {
+    font-family: "Palanquin";
+    font-weight: 400;
+    font-size: 28px;
+    color: var(--secondary-braun);
+    line-height: 110%;
+}
+
+h5 {
+    font-family: "Arima";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 120%;
+    color: var(--secondary-braun);
+    text-align: center;
+}
+
+p,
+li {
+    font-family: "Palanquin";
+    font-size: 24px;
+    color: var(--primary-black-text);
+}
+
+main {
+    max-width: 1440px;
+    width: 100%;
+    padding: 0px 120px;
+    margin: 0px auto;
+}
+
 
 /* #region Header & navbar */
 
